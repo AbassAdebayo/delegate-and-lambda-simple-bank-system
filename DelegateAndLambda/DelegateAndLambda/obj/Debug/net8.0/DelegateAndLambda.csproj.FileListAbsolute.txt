@@ -1,0 +1,14 @@
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\bin\Debug\net8.0\DelegateAndLambda.exe
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\bin\Debug\net8.0\DelegateAndLambda.deps.json
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\bin\Debug\net8.0\DelegateAndLambda.runtimeconfig.json
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\bin\Debug\net8.0\DelegateAndLambda.dll
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\bin\Debug\net8.0\DelegateAndLambda.pdb
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.AssemblyInfoInputs.cache
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.AssemblyInfo.cs
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.csproj.CoreCompileInputs.cache
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.dll
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\refint\DelegateAndLambda.dll
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.pdb
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\DelegateAndLambda.genruntimeconfig.cache
+C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\DelegateAndLambda\DelegateAndLambda\obj\Debug\net8.0\ref\DelegateAndLambda.dll
